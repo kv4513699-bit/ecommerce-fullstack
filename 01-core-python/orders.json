@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "customer": "Kapil",
+    "product": "Headphones",
+    "bill": 1499
+  },
+  {
+    "id": 2,
+    "customer": "Rahul",
+    "product": "Keyboard",
+    "bill": 1998
+  }
+]
